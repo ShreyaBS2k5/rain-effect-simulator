@@ -1,0 +1,56 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    
+}
+.sky {
+  position: relative;      
+  height: 100vh;
+  background: rgb(253, 254, 255);
+  overflow: hidden;         
+}
+
+.cloud-container {
+  position: relative;       
+  display: inline-block;
+  margin: 20px;
+}
+
+.cloud {
+  width: 300px;
+}
+button{
+    margin: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    max-width:fit-content;
+    color: white;
+}
+#rainBtn{
+    background: green;
+}
+#stopBtn{
+    background: rgb(171, 74, 74);
+}
+#rainBtn:hover,#stopBtn:hover{
+    background: #657f7f;
+}
+.raindrop {
+  position: absolute;       
+  width: 3px;
+  height: 10px;
+  background: rgb(76, 76, 202);
+  top: 200px;                
+  animation: fall 2s linear forwards;
+}
+
+@keyframes fall {
+  from { transform: translateY(0); }
+  to { transform: translateY(500px); }
+}
+
+
